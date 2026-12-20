@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import 'data/bluzz_data.dart';
 void main() => runApp(const BluzzApp());
 
 class BluzzApp extends StatelessWidget {
